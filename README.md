@@ -89,6 +89,10 @@ The program was successfully tested on a Windows computer using Python and Power
 
 *Response times may vary depending on network conditions.*
 
+## Diagnostic Test Screenshot
+
+![Network Diagnostic Results](network-diagnostic-results.png)
+
 ## Skills Demonstrated
 
 - Python scripting
